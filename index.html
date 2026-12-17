@@ -51,6 +51,18 @@ a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 </div></header>
 
 <style>
+.watch{background:var(--ds2);padding:34px 0 40px;color:#fff}
+.watch h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:6px}
+.watch p{color:#c4d6c0;margin:0 0 16px;font-size:16px}
+.watch video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;background:#000;box-shadow:0 0 0 2px #f4f8ee33}
+</style>
+<section class="watch" id="watch"><div class="wrap">
+<h2>Watch the walkthrough</h2>
+<p>The whole line in 67 seconds, with sound.</p>
+<video controls playsinline preload="metadata" poster="poster.jpg" src="walkthrough.mp4"></video>
+</div></section>
+
+<style>
 .tool{padding:44px 0;border-bottom:1px solid var(--line)}
 .tool .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:center}
 .tool:nth-of-type(even) .pic{order:-1}
