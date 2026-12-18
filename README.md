@@ -1,6 +1,6 @@
 # Turf Tek contractor sales package
 
-One page that walks through the four contractor sales tools: the turf sales leads, the Long Island contractor leads, the contractor sign-up form and the contractor portal demo.
+One page that walks through the four contractor sales tools: the turf sales leads, the tri-state contractor leads, the contractor sign-up form and the contractor portal demo.
 
 Open `index.html`, or turn on GitHub Pages for this repository (Settings → Pages → Deploy from a branch → `main`, `/root`) to get a link.
 
